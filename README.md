@@ -4,7 +4,7 @@
 
 I'm an aspiring **software engineer** who builds useful, accessible applications and applies machine learning to real-world problems. My work connects software development, data analysis, and a commitment to expanding opportunity through technology.
 
-[LinkedIn](https://www.linkedin.com/in/daniellenyame/) · [Email](mailto:dan2393@my.utexas.edu)
+[LinkedIn](https://www.linkedin.com/in/danielle-nyame) · [Email](mailto:dan2393@my.utexas.edu)
 
 ## Technical skills
 
@@ -68,4 +68,4 @@ Outside of coding, I enjoy mentoring, community service, tennis, and exploring e
 
 ## Let's connect
 
-**[LinkedIn](https://www.linkedin.com/in/daniellenyame/)** · **[dan2393@my.utexas.edu](mailto:dan2393@my.utexas.edu)**
+**[LinkedIn](https://www.linkedin.com/in/danielle-nyame)** · **[dan2393@my.utexas.edu](mailto:dan2393@my.utexas.edu)**
